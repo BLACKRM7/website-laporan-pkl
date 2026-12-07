@@ -1,6 +1,6 @@
 <!-- FOOTER -->
 <footer>
-    <h3 style="color:white;">HUMMATECH</h3>
+    <img class="footer-logo" src="{{ asset('sources/logo/logo-hummatech.png') }}" alt="Logo HUMMATECH">
 
     <p>Website Laporan Praktik Kerja Lapangan</p>
 

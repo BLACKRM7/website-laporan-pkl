@@ -1,30 +1,20 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>@yield('title', 'Laporan PKL') | HUMMATECH</title>
+    <link rel="stylesheet" href="{{ asset('css/style.css') }}">
 </head>
 <body>
-    <div id="app">
-    <div class="main-wrapper main-wrapper-1">
-        <div class="navbar-bg"></div>
-        <!-- navbar -->
-        @include('layout.admin.navbar')
-        <!-- end navbar -->
-        <!-- sidebar -->
-        @include('layout.admin.sidebar')
-        <!-- endside bar -->
-        <!-- Main Content -->
-        @yield('content')
-        <!-- end content -->
-        <!-- footer -->
-        @include('layout.admin.footer')
-        <!-- endfooter -->
-    </div>
-</div>
+    @include('layout.navbar')
 
-        <!-- script js -->
-        <script src="{{ asset('')}}"></script>
+    <main>
+        @yield('content')
+    </main>
+
+    @include('layout.footer')
+
+    <script src="{{ asset('js/script.js') }}"></script>
 </body>
 </html>

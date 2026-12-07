@@ -1,4 +1,5 @@
-@extends(layout)
+@extends('layout.app')
+@section('title', 'Beranda')
 @section('content')
 <div id="beranda" class="section active">
 
@@ -36,33 +37,15 @@
             <h2>Identitas Perusahaan</h2>
 
             <div class="info-grid">
-
-                <div class="info">
-                    <b>Nama Perusahaan</b>
-                    <p>PT Humma Teknologi Indonesia</p>
-                </div>
-
-                <div class="info">
-                    <b>Nama Brand</b>
-                    <p>HUMMATECH</p>
-                </div>
-
-                <div class="info">
-                    <b>Bidang Usaha</b>
-                    <p>Teknologi Informasi</p>
-                </div>
-
-                <div class="info">
-                    <b>Tahun Berdiri</b>
-                    <p>2013</p>
-                </div>
-
+                <div class="info"><b>Nama Perusahaan</b><p>PT Humma Teknologi Indonesia</p></div>
+                <div class="info"><b>Nama Brand</b><p>HUMMATECH</p></div>
+                <div class="info"><b>Bidang Usaha</b><p>Teknologi Informasi</p></div>
+                <div class="info"><b>Tahun Berdiri</b><p>2013</p></div>
             </div>
         </div>
 
         <div class="card">
             <h2>Bidang Layanan</h2>
-
             <ul>
                 <li>Software Development</li>
                 <li>Web Development</li>
@@ -75,58 +58,23 @@
 
         <div class="card">
             <h2>Tujuan Praktik Kerja Lapangan</h2>
-
             <p>
-                Praktik Kerja Lapangan merupakan kegiatan
-                pembelajaran yang bertujuan memberikan
-                pengalaman kerja secara langsung kepada siswa.
+                Praktik Kerja Lapangan merupakan kegiatan pembelajaran
+                yang memberikan pengalaman kerja langsung kepada siswa.
                 Melalui kegiatan ini, siswa dapat mengembangkan
-                keterampilan, pengetahuan, kedisiplinan,
-                dan tanggung jawab sesuai bidang masing-masing.
+                keterampilan, pengetahuan, kedisiplinan, dan tanggung jawab.
             </p>
         </div>
 
         <div class="card">
-            <h2>Tim PKL HUMMATECH</h2>
-
+            <h2 class="team-title">Tim PKL HUMMATECH</h2>
             <div class="member-grid">
-
-                <div class="member">
-                    <div class="avatar">N</div>
-                    <b>Nur Wijaya Kusuma</b>
-                    <p class="role">Project Manager</p>
-                </div>
-
-                <div class="member">
-                    <div class="avatar">N</div>
-                    <b>Naya Rahmatika Ramadani</b>
-                    <p class="role">Project Manager</p>
-                </div>
-
-                <div class="member">
-                    <div class="avatar">A</div>
-                    <b>Asmiranda Puspa Ningtyas</b>
-                    <p class="role">Project Manager</p>
-                </div>
-
-                <div class="member">
-                    <div class="avatar">A</div>
-                    <b>Raden Ajeng Aurora S</b>
-                    <p class="role">UI/UX Designer</p>
-                </div>
-
-                <div class="member">
-                    <div class="avatar">S</div>
-                    <b>Siva Putri Atma Desti</b>
-                    <p class="role">Digital Marketing</p>
-                </div>
-
-                <div class="member">
-                    <div class="avatar">R</div>
-                    <b>Mohammad Romi Syach Putra</b>
-                    <p class="role">Back End Developer</p>
-                </div>
-
+                <div class="member"><div class="avatar"><img src="{{ asset('sources/pp/nur.png') }}" alt="Nur Wijaya Kusuma"></div><b>Nur Wijaya Kusuma</b><p class="role">Project Manager</p></div>
+                <div class="member"><div class="avatar"><img src="{{ asset('sources/pp/nayla.jpg') }}" alt="Nayla Rahmatika Ramadani"></div><b>Naya Rahmatika Ramadani</b><p class="role">Project Manager</p></div>
+                <div class="member"><div class="avatar"><img src="{{ asset('sources/pp/asmiranda.png') }}" alt="Asmiranda Puspa Ningtyas"></div><b>Asmiranda Puspa Ningtyas</b><p class="role">Project Manager</p></div>
+                <div class="member"><div class="avatar"><img src="{{ asset('sources/pp/raden.png') }}" alt="Raden Ajeng Aurora S"></div><b>Raden Ajeng Aurora S</b><p class="role">UI/UX Designer</p></div>
+                <div class="member"><div class="avatar"><img src="{{ asset('sources/pp/siva.png') }}" alt="Siva Putri Atma Desti"></div><b>Siva Putri Atma Desti</b><p class="role">Digital Marketing</p></div>
+                <div class="member"><div class="avatar"><img src="{{ asset('sources/pp/romi.png') }}" alt="Mohammad Romi Syach Putra"></div><b>Mohammad Romi Syach Putra</b><p class="role">Back End Developer</p></div>
             </div>
         </div>
 
